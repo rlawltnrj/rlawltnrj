@@ -2,10 +2,10 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="HamBurGer — CTF player · open-source vulnerability research" src="assets/banner-light.svg" width="100%">
+  <img alt="HBG — Hack. Break. Gain. · CTF & open-source vuln research" src="assets/banner-light.svg" width="100%">
 </picture>
 
-<a href="https://hamburger-cdv.pages.dev"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-hamburger--cdv.pages.dev-6b2fd6?style=for-the-badge&logo=cloudflarepages&logoColor=white"></a>
+<a href="https://hbg-hamburger.pages.dev"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-hbg--hamburger.pages.dev-6b2fd6?style=for-the-badge&logo=cloudflarepages&logoColor=white"></a>
 <a href="https://dreamhack.io/users/92742"><img alt="Dreamhack" src="https://img.shields.io/badge/dreamhack-340_solved-160b2a?style=for-the-badge"></a>
 <a href="https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg"><img alt="Advisories" src="https://img.shields.io/badge/advisories-1_published-1ec8e6?style=for-the-badge&logo=github&logoColor=white"></a>
 
@@ -13,27 +13,27 @@
 
 ## `$ cat about.txt`
 
-- 🍔 **HamBurGer** — CTF player & open-source vulnerability researcher
+- 🍔 **HBG** — *Hack. Break. Gain.* · originally HamBurGer · CTF player & open-source vulnerability researcher
 - 🧩 Rev · Web · Pwn · Crypto — **340** challenges solved on [Dreamhack](https://dreamhack.io/users/92742) (42 Diamond-tier)
 - 🔍 Hunting bugs in open-source projects and reporting them through GitHub private vulnerability reporting
 - 🤖 Built my own **AI orchestration harness** for CTF — triage → recon → analysis → exploit → verify, run both as auto-solve runners and interactively
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="HamBurGer stats" src="assets/stats-light.svg" width="100%">
+  <img alt="HBG stats" src="assets/stats-light.svg" width="100%">
 </picture>
 
 ## `$ ls contests/`
 
 | When | Contest | Stage | Team | Result | Mode |
 |:--|:--|:--|:--|:--|:--|
-| 2026.11 | **N0v4CTF 2026** | Online · team event, entered solo · official #3 (sponsor team excluded) · all-solve | HamBurGer | **#3** / 383<br><sub>5,031 pts · 48/48 solved</sub> | AI runner + interactive |
+| 2026.11 | **N0v4CTF 2026** | Online · team event, entered solo · official #3 (sponsor team excluded) · all-solve | HBG (as HamBurGer) | **#3** / 383<br><sub>5,031 pts · 48/48 solved</sub> | AI runner + interactive |
 | 2026.11 | **Layer7 CTF 2026** | Individual · General division (standing at contest end) | — | **#5** / 242<br><sub>15779.83 pts · 15/18 solved</sub> | AI runner + interactive |
-| 2026.11 | **WHITEHAT 2026** | Quals · Defense track | HamBurGer | **#10** / 69<br><sub>1,510 pts · 16/16 solved</sub> | AI runner + interactive |
+| 2026.11 | **WHITEHAT 2026** | Quals · Defense track | HBG (as HamBurGer) | **#10** / 69<br><sub>1,510 pts · 16/16 solved</sub> | AI runner + interactive |
 | 2026.09 | **DFC 2026 (Digital Forensics Challenge)** | Problem solving · Public sector #10/19 | DIDC | **#51** / 125<br><sub>2657.56 pts</sub> | AI runner (draft) + team review |
-| 2026.08 | **CCE 2026** | Quals | HamBurGer | **#31** / 77<br><sub>2,599 pts · 10/21 solved</sub> | AI runner + interactive |
+| 2026.08 | **CCE 2026** | Quals | HBG (as HamBurGer) | **#31** / 77<br><sub>2,599 pts · 10/21 solved</sub> | AI runner + interactive |
 | 2026.04 | **2026 Cryptanalysis Contest (암호분석경진대회)** | Apr–Jul 2026 | — | Participated | AI interactive |
-| 2026.03 | **CODEGATE 2026** | Quals · General | HamBurGer | **#130** / ~670<br><sub>1,750 pts · 7 solved</sub> | AI interactive + team |
+| 2026.03 | **CODEGATE 2026** | Quals · General | HBG (as HamBurGer) | **#130** / ~670<br><sub>1,750 pts · 7 solved</sub> | AI interactive + team |
 
 ## `$ ls -l advisories/`
 
@@ -55,4 +55,4 @@
 
 ---
 
-<div align="center"><sub><code>$ exit</code> · 🍔 full record → <a href="https://hamburger-cdv.pages.dev">hamburger-cdv.pages.dev</a></sub></div>
+<div align="center"><sub><code>$ exit</code> · 🍔 full record → <a href="https://hbg-hamburger.pages.dev">hbg-hamburger.pages.dev</a></sub></div>
