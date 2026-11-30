@@ -27,7 +27,7 @@
 
 | When | Contest | Stage | Team | Result | Mode |
 |:--|:--|:--|:--|:--|:--|
-| 2026.11 | **N0v4CTF 2026** | Online · team event, entered solo · official #3 (sponsor team excluded) · all-solve | HBG (as HamBurGer) | **#3** / 383<br><sub>5,031 pts · 48/48 solved</sub> | AI runner + interactive |
+| 2026.11 | **N0v4CTF 2026** | Online · team event, entered solo · official 4th place (certificate) · all-solve | HBG (as HamBurGer) | **#4** / 383<br><sub>5,031 pts · 48/48 solved</sub> | AI runner + interactive |
 | 2026.11 | **Layer7 CTF 2026** | Individual · General division (standing at contest end) | — | **#5** / 242<br><sub>15779.83 pts · 15/18 solved</sub> | AI runner + interactive |
 | 2026.11 | **WHITEHAT 2026** | Quals · Defense track | HBG (as HamBurGer) | **#10** / 69<br><sub>1,510 pts · 16/16 solved</sub> | AI runner + interactive |
 | 2026.09 | **DFC 2026 (Digital Forensics Challenge)** | Problem solving · Public sector #10/19 | DIDC | **#51** / 125<br><sub>2657.56 pts</sub> | AI runner (draft) + team review |
