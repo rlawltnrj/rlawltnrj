@@ -7,7 +7,7 @@
 
 <a href="https://hbg-hamburger.pages.dev"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-hbg--hamburger.pages.dev-6b2fd6?style=for-the-badge&logo=cloudflarepages&logoColor=white"></a>
 <a href="https://dreamhack.io/users/92742"><img alt="Dreamhack" src="https://img.shields.io/badge/dreamhack-340_solved-160b2a?style=for-the-badge"></a>
-<a href="https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg"><img alt="Advisories" src="https://img.shields.io/badge/advisories-1_published-1ec8e6?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg"><img alt="Advisories" src="https://img.shields.io/badge/advisories-2_published-1ec8e6?style=for-the-badge&logo=github&logoColor=white"></a>
 
 </div>
 
@@ -40,8 +40,9 @@
 | Advisory | Project | Summary | Weakness | Severity | Status |
 |:--|:--|:--|:--|:--|:--|
 | [`GHSA-rhc2-22vx-4qpg`](https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg) | [OctoPrint](https://github.com/OctoPrint/OctoPrint) | Classic Webcam snapshot credentials are returned by /api/settings to users without the SETTINGS permission | CWE-200 | Low | ✅ Published |
+| [`GHSA-g9hc-mm35-wh9v`](https://github.com/goauthentik/authentik/security/advisories/GHSA-g9hc-mm35-wh9v) | [authentik](https://github.com/goauthentik/authentik) | Recipient override in the SMS authenticator | CWE-640 | High | ✅ Published |
 
-> 🔒 **+17 more** in coordinated disclosure — targets and details stay hidden until each advisory is published.
+> 🔒 **+16 more** in coordinated disclosure — targets and details stay hidden until each advisory is published.
 
 ## `$ which tools`
 
