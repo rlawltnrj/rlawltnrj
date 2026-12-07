@@ -27,7 +27,8 @@
 
 | When | Contest | Stage | Team | Result | Mode |
 |:--|:--|:--|:--|:--|:--|
-| 2026.12 | **Human vs Machine 01** | Online · team · Pure Machine (AI-run) division 1st/32 · 2nd overall · all-solve | HBG | **#2** / 188<br><sub>30,900 pts · 151/151 solved</sub> | AI runner + interactive |
+| 2026.12 | **Human vs Machine 01** | Online · team · Pure Machine (AI-run) division 1st/33 · 2nd overall · all-solve | HBG | **#2** / 213<br><sub>30,900 pts · 151/151 solved</sub> | AI runner + interactive |
+| 2026.12 | **bi0sCTF 2026** | Online · team · entered for learning (ran ~8 of 36 h) · +1 partial | HBG | Participated (for learning)<br><sub>14/17 solved</sub> | AI runner + interactive |
 | 2026.11 | **N0v4CTF 2026** | Online · team event, entered solo · official 4th place (certificate) · all-solve | HBG (as HamBurGer) | **#4** / 383<br><sub>5,031 pts · 48/48 solved</sub> | AI runner + interactive |
 | 2026.11 | **Layer7 CTF 2026** | Individual · General division (standing at contest end) | — | **#5** / 242<br><sub>15779.83 pts · 15/18 solved</sub> | AI runner + interactive |
 | 2026.11 | **WHITEHAT 2026** | Quals · Defense track | HBG (as HamBurGer) | **#10** / 69<br><sub>1,510 pts · 16/16 solved</sub> | AI runner + interactive |
