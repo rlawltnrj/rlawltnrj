@@ -27,6 +27,7 @@
 
 | When | Contest | Stage | Team | Result | Mode |
 |:--|:--|:--|:--|:--|:--|
+| 2026.12 | **niteCTF 2026** | Online · team · Open (AI-allowed) division · all 52 regular challenges + 2 KoTH games · flags submitted by a human | HBG | **#8** / 1339<br><sub>3,998 pts · 52/52 solved</sub> | AI runner + interactive |
 | 2026.12 | **Human vs Machine 01** | Online · team · Pure Machine (AI-run) division champion (certificate)/33 · 2nd overall · all-solve | HBG | **#2** / 213<br><sub>30,900 pts · 151/151 solved</sub> | AI runner + interactive |
 | 2026.12 | **bi0sCTF 2026** | Online · team · entered for learning (ran ~8 of 36 h) · +1 partial | HBG | Participated (for learning)<br><sub>14/17 solved</sub> | AI runner + interactive |
 | 2026.11 | **N0v4CTF 2026** | Online · team event, entered solo · official 4th place (certificate) · all-solve | HBG (as HamBurGer) | **#4** / 383<br><sub>5,031 pts · 48/48 solved</sub> | AI runner + interactive |
