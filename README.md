@@ -27,15 +27,16 @@
 
 | When | Contest | Stage | Team | Result | Mode |
 |:--|:--|:--|:--|:--|:--|
+| 2026.12 | **BackdoorCTF 2026** | Online · team · Open (LLM-assisted) division · all 30 challenges solved | HBG | **#11** / 975<br><sub>11,705 pts · 30/30 solved</sub> | AI runner + interactive |
 | 2026.12 | **niteCTF 2026** | Online · team · Open (AI-allowed) division · all 52 regular challenges + 2 KoTH games · flags submitted by a human | HBG | **#8** / 1339<br><sub>3,998 pts · 52/52 solved</sub> | AI runner + interactive |
 | 2026.12 | **Human vs Machine 01** | Online · team · Pure Machine (AI-run) division champion (certificate)/33 · 2nd overall · all-solve | HBG | **#2** / 213<br><sub>30,900 pts · 151/151 solved</sub> | AI runner + interactive |
-| 2026.12 | **bi0sCTF 2026** | Online · team · entered for learning (ran ~8 of 36 h) · +1 partial | HBG | Participated (for learning)<br><sub>14/17 solved</sub> | AI runner + interactive |
 
 <details>
-<summary><code>$ tail -n 7 contests.log</code> — 7 earlier contests</summary>
+<summary><code>$ tail -n 8 contests.log</code> — 8 earlier contests</summary>
 
 | When | Contest | Stage | Team | Result | Mode |
 |:--|:--|:--|:--|:--|:--|
+| 2026.12 | **bi0sCTF 2026** | Online · team · entered for learning (ran ~8 of 36 h) · +1 partial | HBG | Participated (for learning)<br><sub>14/17 solved</sub> | AI runner + interactive |
 | 2026.11 | **N0v4CTF 2026** | Online · team event, entered solo · official 4th place (certificate) · all-solve | HBG (as HamBurGer) | **#4** / 383<br><sub>5,031 pts · 48/48 solved</sub> | AI runner + interactive |
 | 2026.11 | **Layer7 CTF 2026** | Individual · General division (standing at contest end) | — | **#5** / 242<br><sub>15779.83 pts · 15/18 solved</sub> | AI runner + interactive |
 | 2026.11 | **WHITEHAT 2026** | Quals · Defense track | HBG (as HamBurGer) | **#10** / 69<br><sub>1,510 pts · 16/16 solved</sub> | AI runner + interactive |
