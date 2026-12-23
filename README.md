@@ -6,7 +6,7 @@
 </picture>
 
 <a href="https://hbg-hamburger.pages.dev"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-hbg--hamburger.pages.dev-6b2fd6?style=for-the-badge&logo=cloudflarepages&logoColor=white"></a>
-<a href="https://dreamhack.io/users/92742"><img alt="Dreamhack" src="https://img.shields.io/badge/dreamhack-351_solved-160b2a?style=for-the-badge"></a>
+<a href="https://dreamhack.io/users/92742"><img alt="Dreamhack" src="https://img.shields.io/badge/dreamhack-780_solved-160b2a?style=for-the-badge"></a>
 <a href="https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg"><img alt="Advisories" src="https://img.shields.io/badge/advisories-2_published-1ec8e6?style=for-the-badge&logo=github&logoColor=white"></a>
 
 </div>
@@ -14,7 +14,7 @@
 ## `$ cat about.txt`
 
 - 🍔 **HBG** — *Hack. Break. Gain.* · originally HamBurGer · CTF player & open-source vulnerability researcher
-- 🧩 Rev · Web · Pwn · Crypto — **351** challenges solved on [Dreamhack](https://dreamhack.io/users/92742) (49 Diamond-tier)
+- 🧩 Rev · Web · Pwn · Crypto — **780** challenges solved on [Dreamhack](https://dreamhack.io/users/92742) (57 Diamond-tier)
 - 🔍 Hunting bugs in open-source projects and reporting them through GitHub private vulnerability reporting
 - 🤖 Built my own **AI orchestration harness** for CTF — triage → recon → analysis → exploit → verify, run both as auto-solve runners and interactively
 
@@ -54,7 +54,7 @@
 | [`GHSA-rhc2-22vx-4qpg`](https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg) | [OctoPrint](https://github.com/OctoPrint/OctoPrint) | Classic Webcam snapshot credentials are returned by /api/settings to users without the SETTINGS permission | CWE-200 | Low | ✅ Published |
 | [`GHSA-g9hc-mm35-wh9v`](https://github.com/goauthentik/authentik/security/advisories/GHSA-g9hc-mm35-wh9v) | [authentik](https://github.com/goauthentik/authentik) | Recipient override in the SMS authenticator | CWE-640 | High | ✅ Published |
 
-> 🔒 **+32 more** in coordinated disclosure — targets and details stay hidden until each advisory is published.
+> 🔒 **+39 more** in coordinated disclosure — targets and details stay hidden until each advisory is published.
 
 > 🔧 **+3 fixed** by the maintainers and closed without a public advisory or CVE (reporter credited) — targets and details stay hidden.
 
