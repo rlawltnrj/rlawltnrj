@@ -5,8 +5,8 @@
   <img alt="HBG — Hack. Break. Gain. · CTF & open-source vuln research" src="assets/banner-light.svg" width="100%">
 </picture>
 
-<a href="https://hbg-hamburger.pages.dev"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-hbg--hamburger.pages.dev-6b2fd6?style=for-the-badge&logo=cloudflarepages&logoColor=white"></a>
-<a href="https://dreamhack.io/users/92742"><img alt="Dreamhack" src="https://img.shields.io/badge/dreamhack-1144_solved-160b2a?style=for-the-badge"></a>
+<a href="https://hbgsec.com"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-hbgsec.com-6b2fd6?style=for-the-badge&logo=cloudflarepages&logoColor=white"></a>
+<a href="https://dreamhack.io/users/92742"><img alt="Dreamhack" src="https://img.shields.io/badge/dreamhack-1155_solved-160b2a?style=for-the-badge"></a>
 <a href="https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg"><img alt="Advisories" src="https://img.shields.io/badge/advisories-2_published-1ec8e6?style=for-the-badge&logo=github&logoColor=white"></a>
 
 </div>
@@ -14,7 +14,7 @@
 ## `$ cat about.txt`
 
 - 🍔 **HBG** — *Hack. Break. Gain.* · originally HamBurGer · CTF player & open-source vulnerability researcher
-- 🧩 Rev · Web · Pwn · Crypto — **1144** challenges solved on [Dreamhack](https://dreamhack.io/users/92742) (10 Master-tier · 105 Diamond-tier)
+- 🧩 Rev · Web · Pwn · Crypto — **1155** challenges solved on [Dreamhack](https://dreamhack.io/users/92742) (10 Master-tier · 115 Diamond-tier)
 - 🔍 Hunting bugs in open-source projects and reporting them through GitHub private vulnerability reporting
 - 🤖 Built my own **AI orchestration harness** for CTF — triage → recon → analysis → exploit → verify, run both as auto-solve runners and interactively
 
@@ -36,7 +36,7 @@
 
 | When | Contest | Stage | Team | Result | Mode |
 |:--|:--|:--|:--|:--|:--|
-| 2026.12 | **bi0sCTF 2026** | Online · team · entered for learning (ran ~8 of 36 h) · +1 partial | HBG | Participated (for learning)<br><sub>14/17 solved</sub> | AI runner + interactive |
+| 2026.12 | **bi0sCTF 2026** | Online · team · entered for learning (ran ~8 of 36 h) · +1 partial | HBG | Entered for practice<br><sub>14/17 solved</sub> | AI runner + interactive |
 | 2026.11 | **N0v4CTF 2026** | Online · team event, entered solo · official 4th place (certificate) · all-solve | HBG (as HamBurGer) | **#4** / 383<br><sub>5,031 pts · 48/48 solved</sub> | AI runner + interactive |
 | 2026.11 | **Layer7 CTF 2026** | Individual · General division (standing at contest end) | — | **#5** / 242<br><sub>15779.83 pts · 15/18 solved</sub> | AI runner + interactive |
 | 2026.11 | **WHITEHAT 2026** | Quals · Defense track | HBG (as HamBurGer) | **#10** / 69<br><sub>1,510 pts · 16/16 solved</sub> | AI runner + interactive |
@@ -54,7 +54,7 @@
 | [`GHSA-rhc2-22vx-4qpg`](https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg) | [OctoPrint](https://github.com/OctoPrint/OctoPrint) | Classic Webcam snapshot credentials are returned by /api/settings to users without the SETTINGS permission | CWE-200 | Low | ✅ Published |
 | [`GHSA-g9hc-mm35-wh9v`](https://github.com/goauthentik/authentik/security/advisories/GHSA-g9hc-mm35-wh9v) | [authentik](https://github.com/goauthentik/authentik) | Recipient override in the SMS authenticator | CWE-640 | High | ✅ Published |
 
-> 🔒 **+33 more** in coordinated disclosure — targets and details stay hidden until each advisory is published.
+> 🔒 **+35 more** in coordinated disclosure — targets and details stay hidden until each advisory is published.
 
 > 🔧 **+3 fixed** by the maintainers and closed without a public advisory or CVE (reporter credited) — targets and details stay hidden.
 
@@ -70,4 +70,4 @@
 
 ---
 
-<div align="center"><sub><code>$ exit</code> · 🍔 full record → <a href="https://hbg-hamburger.pages.dev">hbg-hamburger.pages.dev</a></sub></div>
+<div align="center"><sub><code>$ exit</code> · 🍔 full record → <a href="https://hbgsec.com">hbgsec.com</a></sub></div>
