@@ -7,7 +7,7 @@
 
 <a href="https://hbgsec.com"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-hbgsec.com-6b2fd6?style=for-the-badge&logo=cloudflarepages&logoColor=white"></a>
 <a href="https://dreamhack.io/users/92742"><img alt="Dreamhack" src="https://img.shields.io/badge/dreamhack-1776_solved-160b2a?style=for-the-badge"></a>
-<a href="https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg"><img alt="Advisories" src="https://img.shields.io/badge/advisories-2_published-1ec8e6?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg"><img alt="Advisories" src="https://img.shields.io/badge/advisories-4_published-1ec8e6?style=for-the-badge&logo=github&logoColor=white"></a>
 
 </div>
 
@@ -53,10 +53,12 @@
 |:--|:--|:--|:--|:--|:--|
 | [`GHSA-rhc2-22vx-4qpg`](https://github.com/OctoPrint/OctoPrint/security/advisories/GHSA-rhc2-22vx-4qpg) | [OctoPrint](https://github.com/OctoPrint/OctoPrint) | Classic Webcam snapshot credentials are returned by /api/settings to users without the SETTINGS permission | CWE-200 | Low | ✅ Published |
 | [`GHSA-g9hc-mm35-wh9v`](https://github.com/goauthentik/authentik/security/advisories/GHSA-g9hc-mm35-wh9v) | [authentik](https://github.com/goauthentik/authentik) | Recipient override in the SMS authenticator | CWE-640 | High | ✅ Published |
+| [`CVE-2026-163906`](https://www.cve.org/CVERecord?id=CVE-2026-163906) | [NocoBase](https://github.com/nocobase/nocobase) | Path traversal in the /static/plugins/ gateway lets unauthenticated users read server files (before 2.2.57) | CWE-22 | High | ✅ Published |
+| [`CVE-2026-163905`](https://www.cve.org/CVERecord?id=CVE-2026-163905) | [NocoBase](https://github.com/nocobase/nocobase) | Authorization bypass via targetCollection lets any logged-in user read other data and become admin (before 2.2.59) | CWE-863 | Critical | ✅ Published |
 
 > 🔒 **+70 more** in coordinated disclosure — targets and details stay hidden until each advisory is published.
 
-> 🔧 **+3 fixed** by the maintainers and closed without a public advisory or CVE (reporter credited) — targets and details stay hidden.
+> 🔧 **+1 fixed** by the maintainers and closed without a public advisory or CVE (reporter credited) — targets and details stay hidden.
 
 ## `$ which tools`
 
